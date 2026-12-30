@@ -1,20 +1,20 @@
-<h1 align="center">Hi 👋, I'm Arnav</h1>
-<h3 align="center">junior at MSIT, Delhi </h3>
+# Arnav Goel
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=arncv&label=Profile%20views&color=0e75b6&style=flat" alt="arncv" /> </p>
+I'm an **information security analyst** and software developer. I investigate suspicious sign-ins, endpoint alerts and cloud activity. The question I keep coming back to is **what does the evidence actually prove?** A successful sign-in tells me an account was used. Figuring out who used it takes more work.
 
+I bring that same curiosity to the tools I build: show the evidence behind a decision, and be clear about what the tool can't tell you.
 
-👀 I’m interested in Open-Source & passionate about Technology :) 
- - Security & Privacy Enthusiast.(FOSS for life)
- - Deep diving in the world of open source and DEV(maybe :c)
- - Currently learning Rust 
- - Also exploring various things , I may update this frequently ! Thanks :)
- 
-<h3 align="left">Links:</h3>
-<p align="left">
-<a href="https://twitter.com/arnvgl" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="arnvgl" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/arnvgl/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="arnvgl/" height="30" width="40" /></a>
-<a href="https://medium.com/@arnxv" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@arnvgl" height="30" width="40" /></a>
-</p>
+## Selected projects
 
+- **[IAMScope](https://github.com/arncv/someawsthingy)** · Python, FastAPI, React  
+  Why can an IAM user read an S3 object even when their permissions boundary doesn't allow it? Explore four synthetic cases, trace the matching policy statements and compare the result before and after a policy change. The [model](https://github.com/arncv/someawsthingy/blob/main/docs/model.md) covers same-account object reads and flags unsupported inputs rather than guessing.
 
+- **[StegaCode](https://github.com/arncv/StegaCode)** · Rust  
+  A CLI and library for hiding files in PNG images. It calculates capacity before encoding, supports optional password encryption and checks the payload before writing a recovered file. The [format specification](https://github.com/arncv/StegaCode/blob/main/docs/format.md) explains the byte layout and why a checksum alone can't authenticate a file.
+
+- **[DevSecGuard](https://github.com/arncv/DevSecGuard)** · TypeScript, Next.js, MongoDB  
+  A GitHub repository scanner that flags potential secret leaks and patterns associated with SQL injection and cross-site scripting. The dashboard lets you filter findings by severity and review past scans.
+
+## Beyond security
+
+I started out building web apps with friends at hackathons. You can find those projects on [Devpost](https://devpost.com/arncv). I also wrote [YetAnotherShell](https://github.com/arncv/YetAnotherShell), a Rust shell that handles pipes and, if you ask nicely, roasts you.
